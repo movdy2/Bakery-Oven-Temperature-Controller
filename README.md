@@ -1,4 +1,3 @@
-<img width="1242" height="492" alt="simulation" src="https://github.com/user-attachments/assets/09fa16e3-4468-4b20-8625-b387ccae4b93" />
 # Bakery Oven Temperature Controller
 
 [![Check](https://github.com/movdy2/Bakery-Oven-Temperature-Controller/actions/workflows/check.yml/badge.svg)](https://github.com/movdy2/Bakery-Oven-Temperature-Controller/actions/workflows/check.yml)
@@ -42,9 +41,7 @@ You type a temperature and a time on the keypad. The controller heats the oven, 
 
 ## Circuit simulation
 
-Open the circuit in your browser and press **Run**: **[Bakery Oven on Mokxi](https://mokxi.com/p/BQ0qMilrf9gMNanF)**
-
-![The ESP32 circuit in the Mokxi simulator: LCD, keypad, probes, LEDs, L298N and servo](DOCS/images/simulation.png)
+See **[the simulation link and picture](DOCS/SIMULATION.md)**.
 
 ## Try it without hardware
 
