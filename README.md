@@ -14,6 +14,7 @@ You type a temperature and a time on the keypad. The controller heats the oven, 
 ## Contents
 
 - [What it does](#what-it-does)
+- [Circuit simulation](#circuit-simulation)
 - [Try it without hardware](#try-it-without-hardware)
 - [Build the real one](#build-the-real-one)
 - [Connect the dashboard to the oven](#connect-the-dashboard-to-the-oven)
@@ -37,6 +38,12 @@ You type a temperature and a time on the keypad. The controller heats the oven, 
 - **Real oven:** see the real LCD, temperatures, heaters, fan, door and buzzer live.
 - English and Arabic, light and dark, on a computer or a phone.
 - Temperature chart, with a download for Excel.
+
+## Circuit simulation
+
+Open the circuit in your browser and press **Run**: **[Bakery Oven on Mokxi](https://mokxi.com/p/BQ0qMilrf9gMNanF)**
+
+![The ESP32 circuit in the Mokxi simulator: LCD, keypad, probes, LEDs, L298N and servo](DOCS/images/simulation.png)
 
 ## Try it without hardware
 
